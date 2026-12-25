@@ -2,7 +2,7 @@
 
 [![Check the numbers](https://github.com/tookhan1/Excel-QSR-Data-Analysis/actions/workflows/qsr_audit.yml/badge.svg)](https://github.com/tookhan1/Excel-QSR-Data-Analysis/actions/workflows/qsr_audit.yml)
 
-**Five bad rows created most of one store's lead.** This Excel workbook finds them, fixes them, shows what changed, and reports the corrected sales for five quick-service restaurants.
+**The raw sales data has five rows with wrong prices, and they make one store look far ahead of the others.** This Excel workbook uses Power Query to catch and correct them, shows what each correction changed, and reports the corrected sales for five quick-service restaurants.
 
 ![Excel dashboard with revenue cards, store, category, month and channel tables, charts and slicers](docs/images/dashboard.png)
 
