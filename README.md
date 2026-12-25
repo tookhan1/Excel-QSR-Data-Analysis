@@ -58,3 +58,9 @@ A check that totals match from tab to tab would have passed with these rows stil
 ## Source
 
 [Restaurant Sales Data](https://www.kaggle.com/datasets/rohitgrewal/restaurant-sales-data) by rohitgrewal on Kaggle, under the Open Database License. The file used here adds country and cost columns and the three repeated rows described above.
+
+## License
+
+The scripts, Power Query code, formulas and documents are under the [MIT license](LICENSE), so you are welcome to use, change and share them.
+
+The sales data is not covered by MIT. It stays under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/), like the source above. That includes the CSV in `data/` and the copy inside the workbook. If you share a changed version of the data, credit the source and keep the same license.
