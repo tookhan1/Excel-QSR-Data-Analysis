@@ -1,18 +1,60 @@
-# Quick-Service Restaurant (QSR) Sales & Manager Performance Analysis
+# Excel QSR Operations Analysis
 
-An end-to-end commercial sales analysis built in Microsoft Excel examining **257 QSR transactions** across **5 store managers**, **5 menu categories**, and **3 ordering channels** from November to December 2022 ($812,135 in total revenue).
+[![Check the numbers](https://github.com/tookhan1/Excel-QSR-Data-Analysis/actions/workflows/qsr_audit.yml/badge.svg)](https://github.com/tookhan1/Excel-QSR-Data-Analysis/actions/workflows/qsr_audit.yml)
 
-## Key Business Findings
-* **Beverages Lead Unit Volume, Burgers Drive Revenue:** Beverages are the highest-volume item at **35,666 units sold** (30.1% of all 118,539 units), followed by Fries (32,067 units). However, **Burgers generate $392,000.28 in revenue (48.3% of total sales)** due to higher unit pricing ($12.99).
-* **Credit Cards Account for Nearly Half of Sales:** Credit Card transactions represent **49.7%** of total revenue, outpacing Cash (**29.5%**) and Gift Cards (**20.8%**).
-* **Digital & Drive-Thru Ordering Outpace In-Store Traffic:** Online orders (107 transactions) and Drive-thru orders (61 transactions) together represent **65.4% of order volume**, highlighting strong reliance on off-premise channels.
-* **Manager-Level Revenue Concentration:** Top-performing store managers Joao Silva (78 orders) and Tom Jackson (75 orders; $211,522.88 in revenue) account for nearly 60% of total transaction volume.
+**Five bad rows created most of one store's lead.** This Excel workbook finds them, fixes them, shows what changed, and reports the corrected sales for five quick-service restaurants.
 
-## Excel Techniques & Workbook Architecture
-* **`Cleaned Data + Analysis`:** Formatted the raw transaction log as a dynamic Excel Table (`Table2`) with structured reference formulas (`Revenue = Quantity * Price`) and generated **Analysis ToolPak Descriptive Statistics** (mean, median, mode, standard deviation, skewness, and range) for unit pricing and order quantities.
-* **`Analysis Questions`:** Built **Pivot Tables** and percentage-of-total breakdowns to evaluate product unit volume, aggregate revenue, and payment method mix.
-* **`Findings` (Interactive Manager Lookup):** Built a dynamic manager selector using **`XLOOKUP`** and multi-criteria **`SUMIFS`** formulas paired with a category revenue chart (*Set Product Prices Per Managers*) to compare menu performance by manager.
+![Excel dashboard with revenue cards, store, category, month and channel tables, charts and slicers](docs/images/dashboard.png)
 
-## Repository Contents
-* `Excel - QSR Data Analysis.xlsx` — Complete multi-tab workbook containing the structured dataset, descriptive statistics, pivot tables, and interactive manager lookup.
-* `README.md` — Project overview, analytical methodology, and commercial takeaways.
+**Open it:** [Excel workbook](Excel%20-%20QSR%20Data%20Analysis.xlsx) (Microsoft 365) · [6-slide deck](presentation/QSR_Executive_Deck.pptx) · [Dashboard PDF](docs/dashboard.pdf) · [Deck PDF](docs/executive_deck.pdf)
+
+## What was wrong with the data
+
+Five Lisbon rows were priced at 2 to 11 times the usual price, such as a $2.95 beverage entered at $33.22. Three of them also repeated an order that was already in the file.
+
+| | As received | Corrected |
+| :--- | ---: | ---: |
+| Total revenue | $812,135 | **$752,889** |
+| Orders | 257 | **254** |
+| Lisbon's lead over London | $72,032 | **$12,787** |
+| December vs November, revenue per day | -3.1% | **+15.1%** |
+
+A check that totals match from tab to tab would have passed with these rows still in place. It proves no rows were lost, not that the prices are right.
+
+## What the corrected data shows
+
+- **Lisbon and London are nearly level**, at 30% and 28% of revenue with 75 orders each.
+- **Revenue per day rose 15.1% in December**, mostly because orders were larger. The file covers 24 days of November and 29 of December, so comparing monthly totals (+39.1%) overstates the growth.
+- **Burgers bring in half of revenue** from a fifth of orders.
+- **Stores stop reporting on different dates.** Madrid has no sales after Nov 25 and Paris none after Dec 3. That needs an answer before anyone ranks the stores or treats December as a trend.
+
+## How the workbook works
+
+| Tab | What it does |
+| :--- | :--- |
+| `Raw_Data` | The file as received. Prices that differ from the usual price turn red. |
+| `Power_Query_Clean` | Power Query trims the text, finds each product's usual price, and fixes or removes the rows that don't match. |
+| `Data_Checks` | Steps from the raw total to the corrected total, what each fix changed, and the judgement calls. |
+| `Analysis_Pivots` | The PivotTables behind the dashboard. |
+| `Executive_Summary` | The dashboard. All five slicers update every card, table and chart. |
+
+**Excel features used:** Power Query (a staging query feeding two tables), PivotTables and PivotCharts, slicers, `GETPIVOTDATA`, `XLOOKUP`, `LET`, `FILTER`, `UNIQUE`, `SORTBY`, reusable `LAMBDA` functions, data validation and conditional formatting.
+
+**To add data:** paste rows into the table on `Raw_Data`, choose **Data > Refresh All**, and check that `Data_Checks` says "All checks pass".
+
+## Judgement calls and limits
+
+- The three repeated rows are not in the source dataset, so they were removed. The other two odd prices **are** in the source, so resetting them is a judgement call. If they were real, revenue would be $770,636 and Lisbon would lead London by $30,533.
+- The source has no cost data, so there is no margin analysis. The `Cost` column in the raw file is not used.
+- Orders average 461 units, so each row is more likely a batch of sales than one customer's order.
+- Quantities in the raw file are the source's decimal quantities rounded up to whole units.
+
+## Rebuild and check
+
+[`scripts/run_bi_pipeline.ps1`](scripts/run_bi_pipeline.ps1) rebuilds the workbook, dashboard image and deck from the raw CSV. It needs Windows with Excel and PowerPoint.
+
+[`scripts/verify_workbook.ps1`](scripts/verify_workbook.ps1) recalculates the results from the CSV without Excel and compares them with the workbook and deck. GitHub runs it on every push.
+
+## Source
+
+[Restaurant Sales Data](https://www.kaggle.com/datasets/rohitgrewal/restaurant-sales-data) by rohitgrewal on Kaggle, under the Open Database License. The file used here adds country and cost columns and the three repeated rows described above.

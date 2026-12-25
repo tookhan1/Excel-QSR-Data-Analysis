@@ -1,0 +1,19 @@
+name: Check the numbers
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recalculate from the raw CSV and compare with the workbook and deck
+        shell: pwsh
+        run: ./scripts/verify_workbook.ps1

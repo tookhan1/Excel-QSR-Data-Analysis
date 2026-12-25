@@ -1,0 +1,258 @@
+Order ID,Date,Product,Price,Quantity,Cost,City,Country/Region,Purchase Type,Payment Method,Manager,Revenue
+10452,2022-11-07,Fries,3.49,574,0.88,London,United Kingdom,Online , Gift Card,Tom Jackson,2003.26
+10453,2022-11-07,Beverages,2.95,746,4.32,Madrid,Spain,Online , Gift Card,Pablo Perez,2200.70
+10454,2022-11-07,Sides & Other,4.99,201,0.88,Lisbon,Portugal,In-store , Gift Card,Joao Silva,1002.99
+10455,2022-11-08,Burgers,12.99,570,0.88,Berlin,Germany,In-store , Credit Card,Walter Muller,7404.30
+10456,2022-11-08,Chicken Sandwiches,9.95,202,0.47,Berlin,Germany,In-store , Credit Card,Walter Muller,2009.90
+10457,2022-11-08,Fries,3.49,574,2.85,Paris,France,In-store , Credit Card,Remy Monet,2003.26
+10459,2022-11-08,Sides & Other,4.99,201,2.25,Berlin,Germany,In-store , Credit Card,Walter Muller,1002.99
+10460,2022-11-09,Burgers,12.99,555,0.88,Paris,France,In-store , Credit Card,Remy Monet,7209.45
+10461,2022-11-09,Chicken Sandwiches,9.95,202,0.47,Paris,France,In-store , Credit Card,Remy Monet,2009.90
+10462,2022-11-09,Fries,3.49,574,2.25,Paris,France,In-store , Credit Card,Remy Monet,2003.26
+10463,2022-11-09,Beverages,2.95,678,4.32,Paris,France,In-store , Credit Card,Remy Monet,2000.10
+10464,2022-11-09,Sides & Other,4.99,201,2.85,Paris,France,In-store , Credit Card,Remy Monet,1002.99
+10465,2022-11-10,Burgers,12.99,555,2.85,Madrid,Spain,In-store , Credit Card,Pablo Perez,7209.45
+10466,2022-11-10,Chicken Sandwiches,9.95,202,0.88,Madrid,Spain,In-store , Credit Card,Pablo Perez,2009.90
+10467,2022-11-10,Fries,3.49,574,0.47,Madrid,Spain,In-store , Credit Card,Pablo Perez,2003.26
+10468,2022-11-10,Beverages,2.95,678,2.25,Madrid,Spain,In-store , Credit Card,Pablo Perez,2000.10
+10470,2022-11-11,Burgers,12.99,555,4.32,Madrid,Spain,In-store , Credit Card,Pablo Perez,7209.45
+10471,2022-11-11,Chicken Sandwiches,9.95,202,2.85,Madrid,Spain,In-store , Credit Card,Pablo Perez,2009.90
+10472,2022-11-11,Fries,3.49,631,0.88,Madrid,Spain,In-store , Credit Card,Pablo Perez,2202.19
+10473,2022-11-11,Beverages,2.95,678,0.47,Madrid,Spain,In-store , Credit Card,Pablo Perez,2000.10
+10474,2022-11-11,Sides & Other,4.99,201,2.25,Madrid,Spain,In-store , Credit Card,Pablo Perez,1002.99
+10475,2022-11-12,Burgers,12.99,524,4.32,Madrid,Spain,In-store , Credit Card,Pablo Perez,6806.76
+10476,2022-11-12,Chicken Sandwiches,9.95,202,2.85,Madrid,Spain,In-store , Credit Card,Pablo Perez,2009.90
+10477,2022-11-12,Fries,3.49,631,0.88,Madrid,Spain,In-store , Credit Card,Pablo Perez,2202.19
+10478,2022-11-12,Beverages,2.95,678,0.47,Madrid,Spain,In-store , Credit Card,Pablo Perez,2000.10
+10479,2022-11-12,Sides & Other,4.99,201,2.25,Madrid,Spain,In-store , Credit Card,Pablo Perez,1002.99
+10480,2022-11-13,Burgers,12.99,509,4.32,Madrid,Spain,In-store , Credit Card,Pablo Perez,6611.91
+10481,2022-11-13,Chicken Sandwiches,9.95,202,2.85,Madrid,Spain,In-store , Credit Card,Pablo Perez,2009.90
+10482,2022-11-13,Fries,25.50,631,0.47,Lisbon,Portugal,In-store , Credit Card,Joao Silva,16090.50
+10483,2022-11-13,Beverages,33.22,678,2.25,Lisbon,Portugal,In-store , Credit Card,Joao Silva,22523.16
+10483,2022-11-13,Beverages,2.95,678,0.88,Lisbon,Portugal,In-store , Credit Card,Joao Silva,2000.10
+10484,2022-11-13,Sides & Other,21.44,201,4.32,Lisbon,Portugal,In-store , Credit Card,Joao Silva,4309.44
+10484,2022-11-13,Sides & Other,4.99,201,0.47,Lisbon,Portugal,In-store , Credit Card,Joao Silva,1002.99
+10485,2022-11-14,Burgers,12.99,524,4.32,Lisbon,Portugal,In-store , Credit Card,Joao Silva,6806.76
+10485,2022-11-14,Burgers,27.99,524,2.85,Lisbon,Portugal,In-store , Credit Card,Joao Silva,14666.76
+10486,2022-11-14,Chicken Sandwiches,29.05,202,0.88,Lisbon,Portugal,In-store , Credit Card,Joao Silva,5868.10
+10487,2022-11-14,Fries,3.49,631,2.25,Lisbon,Portugal,In-store , Credit Card,Joao Silva,2202.19
+10488,2022-11-14,Beverages,2.95,678,4.32,Lisbon,Portugal,In-store , Credit Card,Joao Silva,2000.10
+10489,2022-11-14,Sides & Other,4.99,201,0.88,Madrid,Spain,In-store , Credit Card,Pablo Perez,1002.99
+10490,2022-11-15,Burgers,12.99,509,0.47,Madrid,Spain,In-store , Credit Card,Pablo Perez,6611.91
+10491,2022-11-15,Chicken Sandwiches,9.95,202,2.25,Madrid,Spain,In-store , Credit Card,Pablo Perez,2009.90
+10492,2022-11-15,Fries,3.49,574,4.32,Madrid,Spain,In-store , Credit Card,Pablo Perez,2003.26
+10493,2022-11-15,Beverages,2.95,678,2.85,Madrid,Spain,In-store , Credit Card,Pablo Perez,2000.10
+10494,2022-11-15,Sides & Other,4.99,201,0.88,Madrid,Spain,In-store , Credit Card,Pablo Perez,1002.99
+10495,2022-11-16,Burgers,12.99,509,0.47,Madrid,Spain,In-store , Credit Card,Pablo Perez,6611.91
+10496,2022-11-16,Chicken Sandwiches,9.95,202,2.25,Madrid,Spain,In-store , Credit Card,Pablo Perez,2009.90
+10497,2022-11-16,Fries,3.49,574,4.32,Madrid,Spain,In-store , Credit Card,Pablo Perez,2003.26
+10498,2022-11-16,Beverages,2.95,678,2.85,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,2000.10
+10499,2022-11-16,Sides & Other,4.99,201,0.88,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,1002.99
+10500,2022-11-17,Burgers,12.99,524,0.47,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,6806.76
+10501,2022-11-17,Chicken Sandwiches,9.95,202,2.25,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,2009.90
+10502,2022-11-17,Fries,3.49,631,4.32,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,2202.19
+10503,2022-11-17,Beverages,2.95,678,2.85,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,2000.10
+10504,2022-11-17,Sides & Other,4.99,201,0.88,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,1002.99
+10505,2022-11-18,Burgers,12.99,539,0.47,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,7001.61
+10506,2022-11-18,Chicken Sandwiches,9.95,202,2.25,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,2009.90
+10507,2022-11-18,Fries,3.49,688,4.32,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,2401.12
+10508,2022-11-18,Beverages,2.95,678,2.85,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,2000.10
+10509,2022-11-18,Sides & Other,4.99,201,0.88,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,1002.99
+10510,2022-11-19,Burgers,12.99,509,0.47,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,6611.91
+10511,2022-11-19,Chicken Sandwiches,9.95,202,2.85,Lisbon,Portugal,Drive-thru , Credit Card,Joao Silva,2009.90
+10512,2022-11-19,Fries,3.49,688,0.88,Lisbon,Portugal,Drive-thru , Credit Card,Joao Silva,2401.12
+10513,2022-11-19,Beverages,2.95,678,0.47,Lisbon,Portugal,Drive-thru , Cash,Joao Silva,2000.10
+10514,2022-11-19,Sides & Other,4.99,201,2.25,Lisbon,Portugal,Drive-thru , Cash,Joao Silva,1002.99
+10515,2022-11-20,Burgers,12.99,478,4.32,Lisbon,Portugal,Drive-thru , Cash,Joao Silva,6209.22
+10516,2022-11-20,Chicken Sandwiches,9.95,202,2.85,Lisbon,Portugal,Drive-thru , Cash,Joao Silva,2009.90
+10520,2022-11-21,Burgers,12.99,493,4.32,Paris,France,Drive-thru , Cash,Remy Monet,6404.07
+10521,2022-11-21,Chicken Sandwiches,9.95,202,2.85,Paris,France,Drive-thru , Cash,Remy Monet,2009.90
+10522,2022-11-21,Fries,3.49,688,0.88,Paris,France,Drive-thru , Cash,Remy Monet,2401.12
+10523,2022-11-21,Beverages,2.95,746,0.47,Paris,France,Drive-thru , Cash,Remy Monet,2200.70
+10524,2022-11-21,Sides & Other,4.99,201,2.25,Paris,France,Drive-thru , Cash,Remy Monet,1002.99
+10525,2022-11-22,Burgers,12.99,462,4.32,Paris,France,Drive-thru , Cash,Remy Monet,6001.38
+10526,2022-11-22,Chicken Sandwiches,9.95,202,2.85,Paris,France,Drive-thru , Cash,Remy Monet,2009.90
+10527,2022-11-22,Fries,3.49,688,0.88,Paris,France,Drive-thru , Cash,Remy Monet,2401.12
+10528,2022-11-22,Beverages,2.95,746,0.47,Paris,France,Drive-thru , Cash,Remy Monet,2200.70
+10529,2022-11-22,Sides & Other,4.99,201,2.25,Paris,France,Drive-thru , Cash,Remy Monet,1002.99
+10530,2022-11-23,Burgers,12.99,478,4.32,Paris,France,Drive-thru , Cash,Remy Monet,6209.22
+10531,2022-11-23,Chicken Sandwiches,9.95,202,2.85,Paris,France,Drive-thru , Cash,Remy Monet,2009.90
+10532,2022-11-23,Fries,3.49,688,2.85,Lisbon,Portugal,Drive-thru , Cash,Joao Silva,2401.12
+10533,2022-11-23,Beverages,2.95,746,0.88,Lisbon,Portugal,Drive-thru , Cash,Joao Silva,2200.70
+10534,2022-11-23,Sides & Other,4.99,201,2.25,Madrid,Spain,Drive-thru , Cash,Pablo Perez,1002.99
+10535,2022-11-24,Burgers,12.99,478,4.32,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,6209.22
+10536,2022-11-24,Chicken Sandwiches,9.95,202,2.85,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,2009.90
+10537,2022-11-24,Fries,3.49,631,0.88,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,2202.19
+10538,2022-11-24,Beverages,2.95,746,0.47,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,2200.70
+10539,2022-11-24,Sides & Other,4.99,201,2.25,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,1002.99
+10540,2022-11-25,Burgers,12.99,462,4.32,Madrid,Spain,Drive-thru , Credit Card,Pablo Perez,6001.38
+10541,2022-11-25,Chicken Sandwiches,9.95,202,0.47,London,United Kingdom,Drive-thru , Credit Card,Tom Jackson,2009.90
+10542,2022-11-25,Fries,3.49,631,2.25,London,United Kingdom,Drive-thru , Credit Card,Tom Jackson,2202.19
+10543,2022-11-25,Beverages,2.95,746,4.32,London,United Kingdom,Drive-thru , Credit Card,Tom Jackson,2200.70
+10544,2022-11-25,Sides & Other,4.99,201,2.85,London,United Kingdom,Drive-thru , Credit Card,Tom Jackson,1002.99
+10545,2022-11-26,Burgers,12.99,447,0.88,London,United Kingdom,Drive-thru , Credit Card,Tom Jackson,5806.53
+10546,2022-11-26,Chicken Sandwiches,9.95,202,0.47,London,United Kingdom,Drive-thru , Credit Card,Tom Jackson,2009.90
+10547,2022-11-26,Fries,3.49,631,2.25,London,United Kingdom,Drive-thru , Credit Card,Tom Jackson,2202.19
+10548,2022-11-26,Beverages,2.95,746,4.32,London,United Kingdom,Drive-thru , Credit Card,Tom Jackson,2200.70
+10549,2022-11-26,Sides & Other,4.99,201,2.85,London,United Kingdom,Drive-thru , Credit Card,Tom Jackson,1002.99
+10550,2022-11-27,Burgers,12.99,462,0.88,London,United Kingdom,Drive-thru , Credit Card,Tom Jackson,6001.38
+10551,2022-11-27,Chicken Sandwiches,9.95,202,0.47,London,United Kingdom,Drive-thru , Credit Card,Tom Jackson,2009.90
+10552,2022-11-27,Fries,3.49,631,2.25,London,United Kingdom,Online , Credit Card,Tom Jackson,2202.19
+10553,2022-11-27,Beverages,2.95,746,4.32,London,United Kingdom,Online , Credit Card,Tom Jackson,2200.70
+10554,2022-11-27,Sides & Other,4.99,201,2.85,London,United Kingdom,Online , Credit Card,Tom Jackson,1002.99
+10555,2022-11-28,Burgers,12.99,478,0.88,London,United Kingdom,Online , Credit Card,Tom Jackson,6209.22
+10556,2022-11-28,Chicken Sandwiches,9.95,202,0.47,London,United Kingdom,Online , Credit Card,Tom Jackson,2009.90
+10557,2022-11-28,Fries,3.49,631,2.25,London,United Kingdom,Online , Credit Card,Tom Jackson,2202.19
+10558,2022-11-28,Beverages,2.95,678,4.32,London,United Kingdom,Online , Credit Card,Tom Jackson,2000.10
+10559,2022-11-28,Sides & Other,4.99,201,2.85,London,United Kingdom,Online , Credit Card,Tom Jackson,1002.99
+10560,2022-11-29,Burgers,12.99,478,0.88,London,United Kingdom,Online , Credit Card,Tom Jackson,6209.22
+10561,2022-11-29,Chicken Sandwiches,9.95,202,0.47,London,United Kingdom,Online , Credit Card,Tom Jackson,2009.90
+10562,2022-11-29,Fries,3.49,631,2.25,London,United Kingdom,Online , Credit Card,Tom Jackson,2202.19
+10563,2022-11-29,Beverages,2.95,678,4.32,London,United Kingdom,Online , Credit Card,Tom Jackson,2000.10
+10564,2022-11-29,Sides & Other,4.99,201,2.85,London,United Kingdom,Online , Credit Card,Tom Jackson,1002.99
+10565,2022-11-30,Burgers,12.99,493,0.88,London,United Kingdom,Online , Credit Card,Tom Jackson,6404.07
+10566,2022-11-30,Chicken Sandwiches,9.95,202,0.47,London,United Kingdom,Online , Credit Card,Tom Jackson,2009.90
+10567,2022-11-30,Fries,3.49,631,2.25,London,United Kingdom,Online , Credit Card,Tom Jackson,2202.19
+10568,2022-11-30,Beverages,2.95,678,4.32,London,United Kingdom,Online , Credit Card,Tom Jackson,2000.10
+10569,2022-11-30,Sides & Other,4.99,201,2.85,London,United Kingdom,Online , Credit Card,Tom Jackson,1002.99
+10570,2022-12-01,Burgers,12.99,493,0.88,London,United Kingdom,Online , Credit Card,Tom Jackson,6404.07
+10571,2022-12-01,Chicken Sandwiches,9.95,202,0.47,London,United Kingdom,Online , Credit Card,Tom Jackson,2009.90
+10572,2022-12-01,Fries,3.49,574,0.88,Paris,France,Online , Credit Card,Remy Monet,2003.26
+10573,2022-12-01,Beverages,2.95,678,0.47,Paris,France,Online , Credit Card,Remy Monet,2000.10
+10574,2022-12-01,Sides & Other,4.99,201,2.25,Paris,France,Online , Credit Card,Remy Monet,1002.99
+10575,2022-12-02,Burgers,12.99,524,4.32,Paris,France,Online , Credit Card,Remy Monet,6806.76
+10576,2022-12-02,Chicken Sandwiches,9.95,202,2.85,Paris,France,Online , Credit Card,Remy Monet,2009.90
+10577,2022-12-02,Fries,3.49,631,0.88,Paris,France,Online , Credit Card,Remy Monet,2202.19
+10578,2022-12-02,Beverages,2.95,678,0.47,Paris,France,Online , Credit Card,Remy Monet,2000.10
+10579,2022-12-02,Sides & Other,4.99,201,2.25,Paris,France,Online , Credit Card,Remy Monet,1002.99
+10580,2022-12-03,Burgers,12.99,524,4.32,Paris,France,Online , Credit Card,Remy Monet,6806.76
+10581,2022-12-03,Chicken Sandwiches,9.95,202,2.85,Paris,France,Online , Credit Card,Remy Monet,2009.90
+10582,2022-12-03,Fries,3.49,631,2.25,London,United Kingdom,Online , Credit Card,Tom Jackson,2202.19
+10583,2022-12-03,Beverages,2.95,678,4.32,London,United Kingdom,Online , Credit Card,Tom Jackson,2000.10
+10584,2022-12-03,Sides & Other,4.99,201,2.85,London,United Kingdom,Online , Credit Card,Tom Jackson,1002.99
+10585,2022-12-04,Burgers,12.99,539,0.88,London,United Kingdom,Online , Credit Card,Tom Jackson,7001.61
+10586,2022-12-04,Chicken Sandwiches,9.95,202,0.47,London,United Kingdom,Online , Credit Card,Tom Jackson,2009.90
+10590,2022-12-05,Burgers,12.99,555,2.25,London,United Kingdom,Online , Credit Card,Tom Jackson,7209.45
+10591,2022-12-05,Chicken Sandwiches,9.95,202,4.32,London,United Kingdom,Online , Credit Card,Tom Jackson,2009.90
+10592,2022-12-05,Fries,3.49,574,2.85,London,United Kingdom,Online , Credit Card,Tom Jackson,2003.26
+10593,2022-12-05,Beverages,2.95,678,0.88,London,United Kingdom,Online , Credit Card,Tom Jackson,2000.10
+10594,2022-12-05,Sides & Other,4.99,201,0.47,London,United Kingdom,Online , Credit Card,Tom Jackson,1002.99
+10595,2022-12-06,Burgers,12.99,539,2.25,London,United Kingdom,Online , Credit Card,Tom Jackson,7001.61
+10596,2022-12-06,Chicken Sandwiches,9.95,202,4.32,London,United Kingdom,Online , Credit Card,Tom Jackson,2009.90
+10597,2022-12-06,Fries,3.49,574,2.85,London,United Kingdom,Online , Credit Card,Tom Jackson,2003.26
+10598,2022-12-06,Beverages,2.95,678,0.88,London,United Kingdom,Online , Credit Card,Tom Jackson,2000.10
+10599,2022-12-06,Sides & Other,4.99,201,0.47,London,United Kingdom,Online , Credit Card,Tom Jackson,1002.99
+10600,2022-12-07,Burgers,12.99,524,2.25,London,United Kingdom,Online , Credit Card,Tom Jackson,6806.76
+10601,2022-12-07,Chicken Sandwiches,9.95,202,4.32,London,United Kingdom,Online , Credit Card,Tom Jackson,2009.90
+10602,2022-12-07,Fries,3.49,631,2.85,London,United Kingdom,Online , Cash,Tom Jackson,2202.19
+10603,2022-12-07,Beverages,2.95,678,0.88,London,United Kingdom,Online , Cash,Tom Jackson,2000.10
+10604,2022-12-07,Sides & Other,4.99,201,0.47,London,United Kingdom,Online , Cash,Tom Jackson,1002.99
+10605,2022-12-08,Burgers,12.99,539,2.25,London,United Kingdom,Online , Cash,Tom Jackson,7001.61
+10606,2022-12-08,Chicken Sandwiches,9.95,202,4.32,London,United Kingdom,Online , Cash,Tom Jackson,2009.90
+10607,2022-12-08,Fries,3.49,631,2.85,London,United Kingdom,Online , Cash,Tom Jackson,2202.19
+10608,2022-12-08,Beverages,2.95,678,0.88,London,United Kingdom,Online , Gift Card,Tom Jackson,2000.10
+10609,2022-12-08,Sides & Other,4.99,201,0.47,London,United Kingdom,Online , Gift Card,Tom Jackson,1002.99
+10610,2022-12-09,Burgers,12.99,570,2.25,London,United Kingdom,Online , Gift Card,Tom Jackson,7404.30
+10611,2022-12-09,Chicken Sandwiches,9.95,202,4.32,London,United Kingdom,Online , Gift Card,Tom Jackson,2009.90
+10612,2022-12-09,Fries,3.49,631,2.85,London,United Kingdom,Online , Gift Card,Tom Jackson,2202.19
+10613,2022-12-09,Beverages,2.95,678,0.88,London,United Kingdom,Online , Gift Card,Tom Jackson,2000.10
+10614,2022-12-09,Sides & Other,4.99,201,0.47,London,United Kingdom,Online , Gift Card,Tom Jackson,1002.99
+10615,2022-12-10,Burgers,12.99,570,2.25,London,United Kingdom,Online , Gift Card,Tom Jackson,7404.30
+10616,2022-12-10,Chicken Sandwiches,9.95,202,4.32,London,United Kingdom,Online , Gift Card,Tom Jackson,2009.90
+10617,2022-12-10,Fries,3.49,631,2.85,London,United Kingdom,Online , Gift Card,Tom Jackson,2202.19
+10618,2022-12-10,Beverages,2.95,678,0.88,London,United Kingdom,Online , Gift Card,Tom Jackson,2000.10
+10619,2022-12-10,Sides & Other,4.99,201,0.47,London,United Kingdom,Online , Gift Card,Tom Jackson,1002.99
+10620,2022-12-11,Burgers,12.99,586,2.25,London,United Kingdom,Online , Gift Card,Tom Jackson,7612.14
+10621,2022-12-11,Chicken Sandwiches,9.95,202,4.32,London,United Kingdom,Online , Gift Card,Tom Jackson,2009.90
+10622,2022-12-11,Fries,3.49,631,2.85,London,United Kingdom,Online , Gift Card,Tom Jackson,2202.19
+10623,2022-12-11,Beverages,2.95,746,0.88,London,United Kingdom,Online , Gift Card,Tom Jackson,2200.70
+10624,2022-12-11,Sides & Other,4.99,201,0.47,London,United Kingdom,Online , Gift Card,Tom Jackson,1002.99
+10625,2022-12-12,Burgers,12.99,570,2.25,London,United Kingdom,Online , Gift Card,Tom Jackson,7404.30
+10626,2022-12-12,Chicken Sandwiches,9.95,202,4.32,London,United Kingdom,Online , Gift Card,Tom Jackson,2009.90
+10627,2022-12-12,Fries,3.49,631,2.85,London,United Kingdom,Online , Gift Card,Tom Jackson,2202.19
+10628,2022-12-12,Beverages,2.95,678,0.47,Lisbon,Portugal,Online , Gift Card,Joao Silva,2000.10
+10629,2022-12-12,Sides & Other,4.99,201,2.25,Lisbon,Portugal,Online , Gift Card,Joao Silva,1002.99
+10630,2022-12-13,Burgers,12.99,570,4.32,Lisbon,Portugal,Online , Cash,Joao Silva,7404.30
+10631,2022-12-13,Chicken Sandwiches,9.95,202,2.85,Lisbon,Portugal,Online , Gift Card,Joao Silva,2009.90
+10632,2022-12-13,Fries,3.49,631,0.88,Lisbon,Portugal,Online , Gift Card,Joao Silva,2202.19
+10633,2022-12-13,Beverages,2.95,678,0.47,Lisbon,Portugal,Online , Gift Card,Joao Silva,2000.10
+10634,2022-12-13,Sides & Other,4.99,201,2.25,Lisbon,Portugal,Online , Gift Card,Joao Silva,1002.99
+10635,2022-12-14,Burgers,12.99,555,4.32,Lisbon,Portugal,Online , Gift Card,Joao Silva,7209.45
+10636,2022-12-14,Chicken Sandwiches,9.95,222,2.85,Lisbon,Portugal,Online , Gift Card,Joao Silva,2208.90
+10637,2022-12-14,Fries,3.49,631,0.88,Lisbon,Portugal,Online , Gift Card,Joao Silva,2202.19
+10638,2022-12-14,Beverages,2.95,678,0.47,Lisbon,Portugal,Online , Gift Card,Joao Silva,2000.10
+10639,2022-12-14,Sides & Other,4.99,201,2.25,Lisbon,Portugal,Online , Gift Card,Joao Silva,1002.99
+10640,2022-12-15,Burgers,12.99,539,4.32,Lisbon,Portugal,Online , Gift Card,Joao Silva,7001.61
+10641,2022-12-15,Chicken Sandwiches,9.95,222,2.85,Lisbon,Portugal,Online , Gift Card,Joao Silva,2208.90
+10642,2022-12-15,Fries,3.49,631,0.88,Lisbon,Portugal,Online , Cash,Joao Silva,2202.19
+10643,2022-12-15,Beverages,2.95,678,0.47,Lisbon,Portugal,Online , Cash,Joao Silva,2000.10
+10644,2022-12-15,Sides & Other,4.99,201,2.25,Lisbon,Portugal,Online , Cash,Joao Silva,1002.99
+10645,2022-12-16,Burgers,12.99,570,4.32,Lisbon,Portugal,Online , Cash,Joao Silva,7404.30
+10646,2022-12-16,Chicken Sandwiches,9.95,222,2.85,Lisbon,Portugal,Online , Cash,Joao Silva,2208.90
+10647,2022-12-16,Fries,3.49,631,0.88,Lisbon,Portugal,Online , Gift Card,Joao Silva,2202.19
+10648,2022-12-16,Beverages,2.95,746,0.47,Lisbon,Portugal,Online , Gift Card,Joao Silva,2200.70
+10649,2022-12-16,Sides & Other,4.99,201,2.25,Lisbon,Portugal,Online , Gift Card,Joao Silva,1002.99
+10650,2022-12-17,Burgers,12.99,586,4.32,Lisbon,Portugal,Online , Gift Card,Joao Silva,7612.14
+10651,2022-12-17,Chicken Sandwiches,9.95,222,2.85,Lisbon,Portugal,Online , Gift Card,Joao Silva,2208.90
+10652,2022-12-17,Fries,3.49,688,0.88,Lisbon,Portugal,Online , Gift Card,Joao Silva,2401.12
+10653,2022-12-17,Beverages,2.95,746,0.47,Lisbon,Portugal,Online , Gift Card,Joao Silva,2200.70
+10654,2022-12-17,Sides & Other,4.99,201,2.25,Lisbon,Portugal,Online , Gift Card,Joao Silva,1002.99
+10655,2022-12-18,Burgers,12.99,601,4.32,Lisbon,Portugal,Online , Gift Card,Joao Silva,7806.99
+10656,2022-12-18,Chicken Sandwiches,9.95,222,2.85,Lisbon,Portugal,Online , Gift Card,Joao Silva,2208.90
+10657,2022-12-18,Fries,3.49,688,0.88,Lisbon,Portugal,Online , Gift Card,Joao Silva,2401.12
+10658,2022-12-18,Beverages,2.95,746,0.47,Lisbon,Portugal,Online , Cash,Joao Silva,2200.70
+10659,2022-12-18,Sides & Other,4.99,201,2.25,Lisbon,Portugal,Online , Cash,Joao Silva,1002.99
+10660,2022-12-19,Burgers,12.99,632,4.32,Lisbon,Portugal,In-store , Cash,Joao Silva,8209.68
+10661,2022-12-19,Chicken Sandwiches,9.95,222,2.85,Lisbon,Portugal,In-store , Cash,Joao Silva,2208.90
+10662,2022-12-19,Fries,3.49,631,0.88,Lisbon,Portugal,In-store , Cash,Joao Silva,2202.19
+10663,2022-12-19,Beverages,2.95,746,0.47,Lisbon,Portugal,In-store , Cash,Joao Silva,2200.70
+10664,2022-12-19,Sides & Other,4.99,201,2.25,Lisbon,Portugal,In-store , Cash,Joao Silva,1002.99
+10665,2022-12-20,Burgers,12.99,647,4.32,Lisbon,Portugal,In-store , Cash,Joao Silva,8404.53
+10666,2022-12-20,Chicken Sandwiches,9.95,222,2.85,Lisbon,Portugal,In-store , Cash,Joao Silva,2208.90
+10667,2022-12-20,Fries,3.49,631,0.88,Lisbon,Portugal,In-store , Cash,Joao Silva,2202.19
+10668,2022-12-20,Beverages,2.95,746,0.47,Lisbon,Portugal,In-store , Cash,Joao Silva,2200.70
+10669,2022-12-20,Sides & Other,4.99,201,2.25,Lisbon,Portugal,In-store , Cash,Joao Silva,1002.99
+10670,2022-12-21,Burgers,12.99,678,4.32,Lisbon,Portugal,In-store , Cash,Joao Silva,8807.22
+10671,2022-12-21,Chicken Sandwiches,9.95,222,2.85,Lisbon,Portugal,In-store , Cash,Joao Silva,2208.90
+10672,2022-12-21,Fries,3.49,631,4.32,Lisbon,Portugal,In-store , Cash,Joao Silva,2202.19
+10673,2022-12-21,Beverages,2.95,746,2.85,Lisbon,Portugal,In-store , Cash,Joao Silva,2200.70
+10674,2022-12-21,Sides & Other,4.99,201,0.88,Lisbon,Portugal,In-store , Cash,Joao Silva,1002.99
+10675,2022-12-22,Burgers,12.99,678,0.47,Lisbon,Portugal,In-store , Cash,Joao Silva,8807.22
+10676,2022-12-22,Chicken Sandwiches,9.95,242,2.25,Lisbon,Portugal,In-store , Cash,Joao Silva,2407.90
+10677,2022-12-22,Fries,3.49,631,4.32,Lisbon,Portugal,In-store , Cash,Joao Silva,2202.19
+10678,2022-12-22,Beverages,2.95,746,2.85,Lisbon,Portugal,In-store , Cash,Joao Silva,2200.70
+10679,2022-12-22,Sides & Other,4.99,201,0.88,Lisbon,Portugal,In-store , Cash,Joao Silva,1002.99
+10680,2022-12-23,Burgers,12.99,647,0.47,Lisbon,Portugal,In-store , Cash,Joao Silva,8404.53
+10681,2022-12-23,Chicken Sandwiches,9.95,242,2.25,Lisbon,Portugal,In-store , Cash,Joao Silva,2407.90
+10682,2022-12-23,Fries,3.49,631,4.32,Lisbon,Portugal,In-store , Cash,Joao Silva,2202.19
+10683,2022-12-23,Beverages,2.95,678,2.85,Lisbon,Portugal,In-store , Cash,Joao Silva,2000.10
+10684,2022-12-23,Sides & Other,4.99,201,0.88,Lisbon,Portugal,In-store , Cash,Joao Silva,1002.99
+10685,2022-12-24,Burgers,12.99,678,0.47,Lisbon,Portugal,In-store , Cash,Joao Silva,8807.22
+10686,2022-12-24,Chicken Sandwiches,9.95,242,2.25,Lisbon,Portugal,In-store , Cash,Joao Silva,2407.90
+10687,2022-12-24,Fries,3.49,631,4.32,Berlin,Germany,In-store , Cash,Walter Muller,2202.19
+10688,2022-12-24,Beverages,2.95,678,2.85,Berlin,Germany,In-store , Cash,Walter Muller,2000.10
+10689,2022-12-24,Sides & Other,4.99,201,0.88,Berlin,Germany,In-store , Cash,Walter Muller,1002.99
+10690,2022-12-25,Burgers,12.99,678,0.47,Berlin,Germany,In-store , Cash,Walter Muller,8807.22
+10691,2022-12-25,Chicken Sandwiches,9.95,262,2.25,Berlin,Germany,In-store , Cash,Walter Muller,2606.90
+10692,2022-12-25,Fries,3.49,631,4.32,Berlin,Germany,In-store , Cash,Walter Muller,2202.19
+10693,2022-12-25,Beverages,2.95,678,2.85,Berlin,Germany,In-store , Cash,Walter Muller,2000.10
+10694,2022-12-25,Sides & Other,4.99,201,0.88,Berlin,Germany,In-store , Cash,Walter Muller,1002.99
+10695,2022-12-26,Burgers,12.99,693,0.47,Berlin,Germany,In-store , Cash,Walter Muller,9002.07
+10696,2022-12-26,Chicken Sandwiches,9.95,282,2.25,Berlin,Germany,In-store , Cash,Walter Muller,2805.90
+10697,2022-12-26,Fries,3.49,631,4.32,Berlin,Germany,In-store , Cash,Walter Muller,2202.19
+10698,2022-12-26,Beverages,2.95,678,2.85,Berlin,Germany,In-store , Cash,Walter Muller,2000.10
+10699,2022-12-26,Sides & Other,4.99,201,0.88,Berlin,Germany,In-store , Cash,Walter Muller,1002.99
+10700,2022-12-27,Burgers,12.99,693,0.47,Berlin,Germany,In-store , Cash,Walter Muller,9002.07
+10701,2022-12-27,Chicken Sandwiches,9.95,282,2.25,Berlin,Germany,In-store , Cash,Walter Muller,2805.90
+10702,2022-12-27,Fries,3.49,631,4.32,Berlin,Germany,In-store , Cash,Walter Muller,2202.19
+10703,2022-12-27,Beverages,2.95,678,2.85,Berlin,Germany,In-store , Gift Card,Walter Muller,2000.10
+10704,2022-12-27,Sides & Other,4.99,201,0.88,Berlin,Germany,Drive-thru , Gift Card,Walter Muller,1002.99
+10705,2022-12-28,Burgers,12.99,724,0.47,Berlin,Germany,Drive-thru , Gift Card,Walter Muller,9404.76
+10706,2022-12-28,Chicken Sandwiches,9.95,302,2.25,Berlin,Germany,Drive-thru , Gift Card,Walter Muller,3004.90
+10707,2022-12-28,Fries,3.49,631,4.32,Berlin,Germany,Drive-thru , Gift Card,Walter Muller,2202.19
+10708,2022-12-28,Beverages,2.95,678,2.85,Berlin,Germany,Drive-thru , Gift Card,Walter Muller,2000.10
+10709,2022-12-28,Sides & Other,4.99,201,0.88,Berlin,Germany,Drive-thru , Gift Card,Walter Muller,1002.99
+10710,2022-12-29,Burgers,12.99,755,0.47,Berlin,Germany,Drive-thru , Gift Card,Walter Muller,9807.45
+10711,2022-12-29,Chicken Sandwiches,9.95,282,2.25,Berlin,Germany,Drive-thru , Gift Card,Walter Muller,2805.90
+10712,2022-12-29,Fries,3.49,631,4.32,Berlin,Germany,Drive-thru , Gift Card,Walter Muller,2202.19
+10713,2022-12-29,Beverages,2.95,678,2.85,Berlin,Germany,Drive-thru , Gift Card,Walter Muller,2000.10

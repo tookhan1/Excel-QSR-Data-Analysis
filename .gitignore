@@ -1,0 +1,12 @@
+# Office / Excel temp & lock files
+~$*.xlsx
+~$*.xlsm
+~$*.xlsb
+*.tmp
+
+# Python environments & secrets
+.venv/
+venv/
+__pycache__/
+.env
+.env.*
